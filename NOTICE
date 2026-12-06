@@ -1,0 +1,7 @@
+This entry implements Herbert Kociemba's two-phase algorithm for the Rubik's Cube
+(phase 1 into the subgroup <U, D, R2, F2, L2, B2>, phase 2 inside it), as published
+by Kociemba (https://kociemba.org/cube.htm). The code in main.ts was written fresh
+for this entry: the cubie move tables are derived from 3D sticker geometry in the
+source itself, and all search tables are generated at startup. The make.fun kit's
+house baseline (itself derived from cubejs, MIT) was studied as a reference for the
+standard method; no kit or cubejs code is copied into this repository.
